@@ -1,0 +1,265 @@
+/* VogueVibe - Royal Plum & Gold Theme CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background-color: #faf5ff; /* फिकट लॅव्हेंडर क्रीम बॅकग्राउंड */
+    overflow-x: hidden;
+    color: #2e1065;
+}
+
+h1 {
+    color: #581c87; /* रॉयल जांभळा */
+    font-size: 32px;
+    font-weight: 800;
+}
+
+h1 span {
+    color: #d97706; /* सोनेरी गोल्ड */
+}
+
+/* टॉप नेव्हिगेशन बार */
+#navbar {
+    min-height: 75px;
+    width: 100%;
+    background-color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5%;
+    gap: 15px;
+    border-bottom: 1px solid #e9d5ff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(88, 28, 135, 0.06);
+}
+
+.search-box {
+    position: relative;
+    flex: 1;
+    max-width: 450px;
+}
+
+.serch-input {
+    height: 40px;
+    width: 100%;
+    border-radius: 20px;
+    font-size: 14px;
+    padding: 0 15px 0 38px;
+    border: 1.5px solid #7e22ce;
+    outline: none;
+    background-color: #fdfaff;
+}
+
+.serch-input:focus {
+    border-color: #d97706;
+}
+
+.serach-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-weight: 600;
+    color: #581c87;
+}
+
+.become, .profile {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.profile:hover, .become:hover {
+    color: #d97706;
+}
+
+/* कॅटेगरी बार */
+.catagry {
+    background-color: #ffffff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 12px 20px;
+    border-bottom: 1px solid #f3e8ff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: #3b0764;
+}
+
+.catagry div:hover {
+    color: #7e22ce;
+}
+
+/* हिरो बॅनर */
+.hero-section {
+    min-height: 290px;
+    background: linear-gradient(135deg, #4c1d95 0%, #6b21a8 60%, #9333ea 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 35px;
+}
+
+.topright {
+    color: #ffffff;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.center {
+    color: #fcd34d; /* सोनेरी पिवळा */
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* वैशिष्ट्ये पट्टी */
+.nav-1 {
+    background-color: #f3e8ff;
+    padding: 14px;
+    display: flex;
+    justify-content: center;
+}
+
+.meesho-features {
+    width: 100%;
+    max-width: 720px;
+    background-color: #ffffff;
+    border-radius: 25px;
+    border: 1px solid #d8b4fe;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #581c87;
+}
+
+/* प्रॉडक्ट कार्ड्स */
+.section-1 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    padding: 25px 5% 50px 5%;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.header {
+    width: 240px;
+    background: #ffffff;
+    border: 1px solid #e9d5ff;
+    border-radius: 14px;
+    padding: 14px;
+    text-align: center;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.header:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(88, 28, 135, 0.14);
+}
+
+.image-1, .image-2, .image-3, .image-4, .image-5, .image-6 {
+    height: 200px;
+    width: 100%;
+    background-color: #f3e8ff;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.image-1 { background-image: url(Meesho-1.webp); }
+.image-2 { background-image: url(meesho-6.webp); }
+.image-3 { background-image: url(meesho-3.webp); }
+.image-4 { background-image: url(meesho-4.webp); }
+.image-5 { background-image: url(meesho-5.webp); }
+.image-6 { background-image: url(meesho-7.webp); }
+
+.header p {
+    font-weight: 600;
+    color: #2e1065;
+    margin-bottom: 5px;
+}
+
+.price-tag {
+    display: block;
+    font-size: 17px;
+    font-weight: bold;
+    color: #1e1b4b;
+    margin-bottom: 10px;
+}
+
+.price-tag small {
+    font-size: 12px;
+    color: #6b21a8;
+    background: #f3e8ff;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+.meesho-btn {
+    width: 100%;
+    background-color: #6b21a8;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.meesho-btn:hover {
+    background-color: #d97706; /* होव्हर केल्यावर सोनेरी रंग */
+}
+
+/* फुटर */
+#f1 {
+    background-color: #2e1065;
+    color: #f3e8ff;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 40px 6%;
+    gap: 20px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 35px;
+}
+
+ul { list-style: none; }
+ul a {
+    color: #e9d5ff;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    margin-top: 6px;
+}
+
+ul a:hover {
+    color: #fcd34d;
+}
+
+@media (max-width: 550px) {
+    .header { width: 100%; }
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VogueVibe | Fashion & Lifestyle by Nikita</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="navbar">
+        <div onclick="filterVogue('all')" style="cursor: pointer;">
+            <h1>🌸 Vogue<span>Vibe</span></h1>
+        </div>
+
+        <div class="search-box">
+            <span class="serach-icon">🔍</span>
+            <input type="text" id="vogueSearch" class="serch-input" placeholder="Search Kurti, Saree, Western Wear..." onkeyup="searchVogue()">
+        </div>
+
+        <div class="nav-right">
+            <div class="become">Trend Blog</div>
+            <div class="profile" onclick="showVogueCart()">
+                🛍️ Bag (<span id="vogue-cart-count" style="color: #e11d48; font-weight: bold;">0</span>)
+            </div>
+        </div>
+    </header>
+
+    <nav class="catagry">
+        <div onclick="filterVogue('all')">All Styles</div>
+        <div onclick="filterVogue('kurti')">Ethnic & Kurtis</div>
+        <div onclick="filterVogue('women')">Western Wear</div>
+        <div onclick="filterVogue('beauty')">Beauty & Care</div>
+        <div onclick="filterVogue('men')">Men's Fashion</div>
+        <div onclick="filterVogue('kids')">Kids Corner</div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <h2 class="topright">Elevate Your Everyday Style</h2>
+            <p class="center">Trendy Fashion • Affordable Prices • Free Shipping</p>
+        </div>
+    </section>
+
+    <div class="nav-1">
+        <div class="meesho-features">
+            <span>✨ Curated Trends</span>
+            <span>🚚 Free Delivery</span>
+            <span>🔄 Easy Returns</span>
+        </div>
+    </div>
+
+    <main>
+        <h2 style="text-align: center; margin: 25px 0 10px 0; color: #881337;">Featured Collections</h2>
+        <section class="section-1" id="vogueProducts">
+            <div class="header" data-cat="kurti women" data-name="ethnic wear kurti">
+                <div class="image-1"></div>
+                <p>Floral Ethnic Kurti</p>
+                <span class="price-tag">₹299 <small>Free Delivery</small></span>
+                <button class="meesho-btn" onclick="addVogueCart('Floral Ethnic Kurti')">Add to Bag</button>
+            </div>
+
+            <div class="header" data-cat="kurti women" data-name="designer festive saree">
+                <div class="image-2"></div>
+                <p>Festive Silk Saree</p>
+                <span class="price-tag">₹449 <small>Free Delivery</small></span>
+                <button class="meesho-btn" onclick="addVogueCart('Festive Silk Saree')">Add to Bag</button>
+            </div>
+
+            <div class="header" data-cat="men" data-name="mens casual shirt">
+                <div class="image-3"></div>
+                <p>Men's Linen Casual Shirt</p>
+                <span class="price-tag">₹349 <small>Free Delivery</small></span>
+                <button class="meesho-btn" onclick="addVogueCart('Men Linen Shirt')">Add to Bag</button>
+            </div>
+
+            <div class="header" data-cat="kids" data-name="kids party wear">
+                <div class="image-4"></div>
+                <p>Kids Festive Outfit</p>
+                <span class="price-tag">₹279 <small>Free Delivery</small></span>
+                <button class="meesho-btn" onclick="addVogueCart('Kids Festive Outfit')">Add to Bag</button>
+            </div>
+
+            <div class="header" data-cat="beauty women" data-name="skincare beauty combo">
+                <div class="image-5"></div>
+                <p>Natural Glow Skincare Set</p>
+                <span class="price-tag">₹199 <small>Free Delivery</small></span>
+                <button class="meesho-btn" onclick="addVogueCart('Natural Glow Set')">Add to Bag</button>
+            </div>
+
+            <div class="header" data-cat="women" data-name="western stylish top">
+                <div class="image-6"></div>
+                <p>Chic Western Top</p>
+                <span class="price-tag">₹249 <small>Free Delivery</small></span>
+                <button class="meesho-btn" onclick="addVogueCart('Chic Western Top')">Add to Bag</button>
+            </div>
+        </section>
+    </main>
+
+    <footer id="f1">
+        <div class="about">
+            <h3>VogueVibe Fashion Hub</h3>
+            <p style="color: #fecdd3; margin-top: 8px; font-size: 14px;">Educational Web Design Project created by <strong>Nikita</strong></p>
+        </div>
+        <div class="footer-links">
+            <ul><li><a href="#">Lookbook</a></li><li><a href="#">Style Guide</a></li></ul>
+            <ul><li><a href="#">Shipping Info</a></li><li><a href="#">Contact Us</a></li></ul>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
